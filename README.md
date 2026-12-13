@@ -2,7 +2,6 @@
 
 I'm [**Bosco**](https://bosco.ng), a third-year CS student at Queen's University, scaling high-growth startups ($0 → $8M ARR in 6 months) and building products for my communities (8,400+ users).
 
-**Experience**
 - **Software Engineer Intern @ [Clover Labs](https://cloverlabs.ai)**:Canada's fastest-growing startup, building a portfolio of four verticalized AI growth agents ('leafs').
 - **Founder @ [Pobi](https://pobi.bet)**: AI-powered prediction markets analyzer that hit 100+ users and $1.5K MRR in 31 days.
 - **Software Engineer Intern @ [Lawtonica](https://lawtonica.ca)**: AI platform for building code and zoning research across 50+ Ontario municipalities (Kingston Mayor's Innovation Challenge winner, supported by the City of Kingston and OCI).**Community**
