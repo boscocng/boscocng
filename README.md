@@ -1,6 +1,4 @@
-### Hey there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
-
-I'm [**Bosco**](https://bosco.ng), CS student at Queen's University, scaling high-growth startups ($0 → $8M ARR in 6 months) and building products for my communities (8,400+ users).
+Hey I'm [**Bosco**](https://bosco.ng), CS student at Queen's University, scaling high-growth startups ($0 → $8M ARR in 6 months) and building products for my communities (8,400+ users).
 
 **Experience**
 
